@@ -1,0 +1,9 @@
+llama-index-core
+llama-index-llms-openai-like
+llama-index-readers-file
+fastapi
+uvicorn
+requests
+pydantic
+instructor
+openai
